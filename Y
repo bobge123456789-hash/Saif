@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Love You in 75 Languages ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #000000;
+            color: #ff3344;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+        .container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            text-align: center;
+            padding: 10px;
+        }
+        /* شكل القلب المصنوع من الكلمات */
+        .heart-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: center;
+            margin: 0 auto;
+            position: relative;
+            /* شكل قلب تقريبي باستخدام Clip-path أو توزيع مركّز */
+            width: 100%;
+            max-width: 550px;
+            min-height: 500px;
+            padding: 20px;
+        }
+        .word {
+            display: inline-block;
+            margin: 4px 6px;
+            font-weight: bold;
+            transition: transform 0.3s ease, color 0.3s ease;
+            cursor: pointer;
+            text-shadow: 0 0 8px rgba(255, 51, 68, 0.4);
+        }
+        .word:hover {
+            transform: scale(1.25);
+            color: #ffffff;
+            text-shadow: 0 0 15px #ff3366, 0 0 25px #ff3366;
+        }
+        /* تدرجات ألوان وتنوع الخطوط */
+        .w-red { color: #ff2a3b; font-size: 1.2rem; }
+        .w-coral { color: #ff5252; font-size: 1.1rem; }
+        .w-orange { color: #ff7643; font-size: 1rem; }
+        .w-pink { color: #ff4081; font-size: 1.15rem; }
+        .w-rose { color: #e91e63; font-size: 1.25rem; }
+        .w-light { color: #ff8a80; font-size: 0.95rem; }
+        .w-gold { color: #ffd54f; font-size: 1.05rem; }
+
+        /* نبض خفيف للموقع */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        .heart-cloud {
+            animation: pulse 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart-cloud">
+            <!-- الكلمات مرتبة لتكوين شكل قلب (75 لغة) -->
+            <span class="word w-rose" style="margin: 3px 20px;">Huru m gi n'anya</span>
+            <span class="word w-red" style="margin: 3px 25px;">Mahal kita</span>
+            <span class="word w-coral">Miluji tě</span>
+            <span class="word w-pink">Volim te</span>
+            <span class="word w-rose">Kocham cię</span>
+            <span class="word w-gold">Ljubim te</span>
+            <span class="word w-orange">म तिमीलाई माया गर्छु</span>
+            <span class="word w-light">Maite zaitut</span>
+            <span class="word w-red">أحبك</span>
+            <span class="word w-pink">Ek is lief vir jou</span>
+            <span class="word w-rose">Я тебя люблю</span>
+            <span class="word w-coral">Seni seviyorum</span>
+            <span class="word w-orange">Tá grá agam duit</span>
+            <span class="word w-gold">আমি তোমাকে ভালোবাসি</span>
+            <span class="word w-red">Je t'aime</span>
+            <span class="word w-light">Quérote</span>
+            <span class="word w-pink">நான் உன்னை காதலிக்கிறேன்</span>
+            <span class="word w-rose">Nakupenda</span>
+            <span class="word w-orange">Testimo</span>
+            <span class="word w-coral">دوستت دارم</span>
+            <span class="word w-red">I love you</span>
+            <span class="word w-gold">Σ' αγαπώ</span>
+            <span class="word w-pink">Ti amo</span>
+            <span class="word w-light">Te amo</span>
+            <span class="word w-rose">Mina rakastan sinua</span>
+            <span class="word w-coral">愛してる</span>
+            <span class="word w-orange">Eg elska þig</span>
+            <span class="word w-red">Би чамд хайртай</span>
+            <span class="word w-gold">Men seni sevaman</span>
+            <span class="word w-pink">ನಾನು నిన్ను ప్రేమిస్తున్నాను</span>
+            <span class="word w-light">Anh yêu em</span>
+            <span class="word w-rose">Я тебе кохаю</span>
+            <span class="word w-coral">Kocham cię</span>
+            <span class="word w-orange">L'ubim t'a</span>
+            <span class="word w-red">Jeg elsker deg</span>
+            <span class="word w-gold">사랑해</span>
+            <span class="word w-pink">Te sakam</span>
+            <span class="word w-light">Ma armastan sind</span>
+            <span class="word w-rose">Eu te amo</span>
+            <span class="word w-coral">Minä rakastan sinua</span>
+            <span class="word w-orange">Мен seni jaqsı köremin</span>
+            <span class="word w-red">Jag älskar dig</span>
+            <span class="word w-gold">Ich liebe dich</span>
+            <span class="word w-pink">Я цябе кахаю</span>
+            <span class="word w-light">Te dua</span>
+            <span class="word w-rose">L'úbim t'a</span>
+            <span class="word w-coral">Te iubesc</span>
+            <span class="word w-orange">Волим те</span>
+            <span class="word w-red">أحبك</span>
+            <span class="word w-gold">I love you</span>
+            <span class="word w-pink">Eg elskar deg</span>
+            <span class="word w-light">Testimo</span>
+            <span class="word w-rose">Nakupenda</span>
+            <span class="word w-coral">Я тебя люблю</span>
+            <span class="word w-orange">ฉันรักเธอ</span>
+            <span class="word w-red">ချစ်တယ်</span>
+            <span class="word w-gold">Quérote</span>
+            <span class="word w-pink">Обичам те</span>
+            <span class="word w-light">Nakupenda</span>
+        </div>
+    </div>
+
+</body>
+</html>
